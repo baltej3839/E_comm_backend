@@ -9,5 +9,5 @@ router.post("/register",registerUser)
 router.post("/login",authenticateUser)
 
 router.post("logout",logOutUser)
-
+ 
 export default router
